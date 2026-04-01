@@ -72,7 +72,7 @@ export default function Experience() {
             className="text-xs tracking-[0.3em] uppercase font-mono mb-4"
             style={{ color: "rgba(0,212,255,0.5)" }}
           >
-            Where I've Worked
+            Where I&apos;ve Worked
           </p>
           <h2
             className="text-white font-bold tracking-[-0.025em] leading-none"
